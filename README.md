@@ -1,5 +1,5 @@
 # 💫 About Me:
-Python Developer |Software Engineer | Web Development | SQL | Learning new Tools & Technology
+Motivated and detail-oriented IT student with vast experience in programming and software development. Enthusiastic about acquiring new technologies and applying technical skills in real-life situations. Looking for career advancement with innovative companies while developing my professional skills in the field of information technology.
 
 
 ## 🌐 Socials:
