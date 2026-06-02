@@ -1,6 +1,5 @@
 # 💫 About Me:
-Motivated and detail-oriented IT student with vast experience in programming and software development. Enthusiastic about acquiring new technologies and applying technical skills in real-life situations. Looking for career advancement with innovative companies while developing my professional skills in the field of information technology.
-
+Information Technology undergraduate with practical experience in Python, Web Development, and SQL. Developed AI powered healthcare systems, recommendation engines, voice assistants, and responsive web applications. Strong  foundation in technical and analytical skills, combined with the ability to adapt quickly to new challenges. Seeking an opportunity to begin a rewarding career where I can contribute effectively, gain practical experience, and grow within a forward-thinking organization. 
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/gulshann.17) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/er-gulshan-kumar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:gulshankumar05820@gmail.com) 
